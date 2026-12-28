@@ -53,17 +53,17 @@ SK海力士於十二月二十七日宣布完成HBM4E開發並啟動量產，率�
 
 ## 資訊來源清單
 
-① 特朗普不簽晶片法案 — 澎湃新聞・解放日報／上觀・金十數據／南華早報・Bloomberg／chipsact.com 2026-12-21/28
-② 谷歌Gemini密碼分析護欄 — Google DeepMind官方博客・ccidnet・AIDaily・AI Safety HOT 2026-12-27/28
-③ OpenAI宣稱完整證明BSD猜想 — The Decoder・thecodew・51CTO・rclabs AI Daily 2026-12-28
-④ 法國Mistral Vibe沙盒入侵 — Reuters／AFP・中新經緯・IT之家／新浪・ActuIA／Cyberattaque 2026-12-27/28
-⑤ Anthropic限制與授權反制 — 澎湃／環球時報・thecodew・華爾街見聞・51CTO 2026-12-28
-⑥ SK海力士量產HBM4E — 華爾街見聞・格隆匯・鳳凰網科技 2026-12-28
-⑦ 美股收跌與OpenAI收入放緩 — 金十數據・格隆匯・財聯社・美股行情數據 2026-12-28/29
-⑧ 中國人工智能法草案初次審議 — 新華社・澎湃新聞・界面新聞・AI Safety HOT 2026-12-28
-⑨ 50多家支付機構遭AI輔助入侵 — 財新／彭博社・華爾街見聞・華西證券・鳳凰網科技 2026-12-28
-⑩ 原力靈機開源DM1-Flash — 澎湃新聞・投資界／新浪財經 2026-12-28
+1. ① 特朗普不簽晶片法案 — 澎湃新聞・解放日報／上觀・金十數據／南華早報・Bloomberg／chipsact.com 2026-12-21/28
+2. ② 谷歌Gemini密碼分析護欄 — Google DeepMind官方博客・ccidnet・AIDaily・AI Safety HOT 2026-12-27/28
+3. ③ OpenAI宣稱完整證明BSD猜想 — The Decoder・thecodew・51CTO・rclabs AI Daily 2026-12-28
+4. ④ 法國Mistral Vibe沙盒入侵 — Reuters／AFP・中新經緯・IT之家／新浪・ActuIA／Cyberattaque 2026-12-27/28
+5. ⑤ Anthropic限制與授權反制 — 澎湃／環球時報・thecodew・華爾街見聞・51CTO 2026-12-28
+6. ⑥ SK海力士量產HBM4E — 華爾街見聞・格隆匯・鳳凰網科技 2026-12-28
+7. ⑦ 美股收跌與OpenAI收入放緩 — 金十數據・格隆匯・財聯社・美股行情數據 2026-12-28/29
+8. ⑧ 中國人工智能法草案初次審議 — 新華社・澎湃新聞・界面新聞・AI Safety HOT 2026-12-28
+9. ⑨ 50多家支付機構遭AI輔助入侵 — 財新／彭博社・華爾街見聞・華西證券・鳳凰網科技 2026-12-28
+10. ⑩ 原力靈機開源DM1-Flash — 澎湃新聞・投資界／新浪財經 2026-12-28
 
 ## 免責聲明
 
-以上資訊僅供參考，不構成任何投資建議
+以上資訊僅供參考，不構成任何投資建議。
